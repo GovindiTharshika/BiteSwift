@@ -1,0 +1,6 @@
+{
+  "name": "BiteSwift",
+  "description": "A modern food delivery platform centering real-time order tracking, sandbox payment, multi-role interactions, and AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
